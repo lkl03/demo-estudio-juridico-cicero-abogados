@@ -1,2 +1,7 @@
-# demo-estudio-juridico-cicero-abogados
-Demo web para Estudio Jurídico Cicero ABOGADOS — diseñada por eterlab.
+# Estudio Jurídico Cicero ABOGADOS
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
